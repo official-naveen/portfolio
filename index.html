@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+    <title>Naveen Kumar | Full-Stack Developer in Delhi, India</title>
+    <meta name="description" content="Portfolio of Naveen Kumar, a full-stack developer in Delhi, India. Web apps, Chrome extensions and Python tools, including KeepIt, YouTube RAG and EchoMemories.">
+    <meta name="author" content="Naveen Kumar">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <link rel="canonical" href="https://official-naveen.github.io/portfolio/">
+
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="#ede7da" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#121110" media="(prefers-color-scheme: dark)">
+    <link rel="icon" href="assets/img/favicon.png" type="image/png">
+    <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+
+    <!-- social -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Naveen Kumar">
+    <meta property="og:locale" content="en_IN">
+    <meta property="og:title" content="Naveen Kumar | Full-Stack Developer in Delhi, India">
+    <meta property="og:description" content="Portfolio of Naveen Kumar, a full-stack developer in Delhi, India. Web apps, Chrome extensions and Python tools, including KeepIt, YouTube RAG and EchoMemories.">
+    <meta property="og:url" content="https://official-naveen.github.io/portfolio/">
+    <meta property="og:image" content="https://official-naveen.github.io/portfolio/assets/img/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Naveen Kumar, full-stack developer from Delhi, India">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Naveen Kumar | Full-Stack Developer in Delhi, India">
+    <meta name="twitter:description" content="Portfolio of Naveen Kumar, a full-stack developer in Delhi, India. Web apps, Chrome extensions and Python tools, including KeepIt, YouTube RAG and EchoMemories.">
+    <meta name="twitter:image" content="https://official-naveen.github.io/portfolio/assets/img/og-image.jpg">
+
+    <link rel="preload" as="image" href="assets/img/photo.jpg" fetchpriority="high">
+
+    <!-- theme before paint -->
+    <script>
+      document.documentElement.classList.add('js');
+      try {
+        var saved = localStorage.getItem('theme');
+        if (saved) document.documentElement.setAttribute('data-theme', saved);
+      } catch (e) {}
+    </script>
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- json-ld -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Person",
+          "@id": "https://official-naveen.github.io/portfolio/#person",
+          "name": "Naveen Kumar",
+          "jobTitle": "Full-Stack Developer",
+          "url": "https://official-naveen.github.io/portfolio/",
+          "image": "https://official-naveen.github.io/portfolio/assets/img/photo.jpg",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Delhi",
+            "addressCountry": "IN"
+          },
+          "alumniOf": {
+            "@type": "CollegeOrUniversity",
+            "name": "University of Delhi"
+          },
+          "knowsLanguage": [
+            "hi",
+            "en"
+          ],
+          "knowsAbout": [
+            "JavaScript",
+            "Python",
+            "React",
+            "Next.js",
+            "Node.js",
+            "PostgreSQL",
+            "TensorFlow",
+            "LangChain",
+            "Chrome extensions"
+          ],
+          "sameAs": [
+            "https://github.com/official-naveen",
+            "https://www.linkedin.com/in/naveen-kumar-854737446/",
+            "https://www.fiverr.com/pookie_pakoda"
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://official-naveen.github.io/portfolio/#website",
+          "url": "https://official-naveen.github.io/portfolio/",
+          "name": "Naveen Kumar",
+          "inLanguage": "en-IN",
+          "publisher": {
+            "@id": "https://official-naveen.github.io/portfolio/#person"
+          }
+        },
+        {
+          "@type": "ProfilePage",
+          "@id": "https://official-naveen.github.io/portfolio/#profile",
+          "url": "https://official-naveen.github.io/portfolio/",
+          "name": "Naveen Kumar | Full-Stack Developer in Delhi, India",
+          "inLanguage": "en-IN",
+          "isPartOf": {
+            "@id": "https://official-naveen.github.io/portfolio/#website"
+          },
+          "mainEntity": {
+            "@id": "https://official-naveen.github.io/portfolio/#person"
+          }
+        },
+        {
+          "@type": "ItemList",
+          "name": "Selected work",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "item": {
+                "@type": "CreativeWork",
+                "name": "KeepIt",
+                "description": "Chrome tab and workspace manager. Group open tabs into workspaces and switch between them. Live on the Chrome Web Store with free and Pro plans.",
+                "url": "https://chromewebstore.google.com/detail/keepit-%E2%80%93-tab-workspaces-s/mhldbdlepccoejdjnhogckbgijohddlg?hl=en-US",
+                "author": {
+                  "@id": "https://official-naveen.github.io/portfolio/#person"
+                }
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "item": {
+                "@type": "CreativeWork",
+                "name": "YouTube RAG",
+                "description": "Chat with any video. Answers only from the transcript, with timestamped chunks, direct timestamp lookup and follow-up memory.",
+                "url": "https://github.com/official-naveen/youtube-rag",
+                "author": {
+                  "@id": "https://official-naveen.github.io/portfolio/#person"
+                }
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "item": {
+                "@type": "CreativeWork",
+                "name": "EchoMemories",
+                "description": "Anonymous social app. Anonymity enforced server-side, Prisma schema, JWT auth.",
+                "url": "https://echomemories-three.vercel.app",
+                "author": {
+                  "@id": "https://official-naveen.github.io/portfolio/#person"
+                }
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "item": {
+                "@type": "CreativeWork",
+                "name": "Fox Blogs",
+                "description": "Blogging platform. Write, publish and read posts, with admin and ownership rules enforced on the backend.",
+                "url": "https://fox-blogs.vercel.app",
+                "author": {
+                  "@id": "https://official-naveen.github.io/portfolio/#person"
+                }
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 5,
+              "item": {
+                "@type": "CreativeWork",
+                "name": "Hindi Sentiment Analysis",
+                "description": "BiLSTM with Word2Vec on about 9,000 Hindi tweets, about 76% accuracy.",
+                "url": "https://github.com/official-naveen/hindi-sentiment-analysis",
+                "author": {
+                  "@id": "https://official-naveen.github.io/portfolio/#person"
+                }
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 6,
+              "item": {
+                "@type": "CreativeWork",
+                "name": "LookTalk",
+                "description": "Image captioning with ResNet50 features and an LSTM decoder trained on Flickr30k.",
+                "url": "https://github.com/official-naveen/Image-Captioning",
+                "author": {
+                  "@id": "https://official-naveen.github.io/portfolio/#person"
+                }
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 7,
+              "item": {
+                "@type": "CreativeWork",
+                "name": "AstroInfo",
+                "description": "NASA Picture of the Day new tab. Date browsing, favorites, local history.",
+                "url": "https://github.com/official-naveen/Astro-Info-Chrome-Extension",
+                "author": {
+                  "@id": "https://official-naveen.github.io/portfolio/#person"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+
+    <header class="top">
+      <div class="wrap">
+        <a class="brand" href="#hero" aria-label="Naveen Kumar, back to top">Naveen<span class="bl"> Kumar</span></a>
+        <nav aria-label="Primary">
+          <a href="#work">Work</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+          <button id="theme" type="button" aria-label="Toggle colour theme">◐</button>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" class="wrap">
+      <!-- hero -->
+      <section id="hero">
+        <div class="strip mono"><span><i class="sq"></i>Open to entry-level roles</span><span>Delhi, India · <span id="clock"></span></span></div>
+
+        <div class="hero">
+          <div>
+            <h1 class="serif"><span class="ln"><span>Naveen</span></span><span class="ln"><span>Kumar</span></span></h1>
+
+            <p class="dv"><span lang="hi">नवीन कुमार</span> — Full-Stack Developer</p>
+
+            <p class="tag serif">I build <mark>web apps</mark>, <mark>Chrome extensions</mark> and <mark>Python tools</mark>, and I ship them.</p>
+
+            <div class="acts"><a class="btn" href="assets/docs/Naveen_Kumar_Resume.pdf" download>Download Résumé ↓</a><a class="lk" href="https://github.com/official-naveen" target="_blank" rel="noopener">GitHub ↗</a><a class="lk" href="https://www.linkedin.com/in/naveen-kumar-854737446/" target="_blank" rel="noopener">LinkedIn ↗</a><a class="lk" href="https://www.fiverr.com/pookie_pakoda" target="_blank" rel="noopener">Fiverr ↗</a><a class="lk" href="mailto:contact.naveen.work@gmail.com">Email ↗</a></div>
+          </div>
+
+          <figure class="pic"><img class="ph" src="assets/img/photo.jpg" alt="Portrait of Naveen Kumar, full-stack developer from Delhi, India" width="290" height="362" loading="eager" fetchpriority="high">
+            <figcaption class="mono">Fig. 01 — Naveen Kumar</figcaption>
+          </figure>
+        </div>
+
+      </section>
+
+      <!-- ticker -->
+      <div class="band serif" aria-hidden="true">
+        <div class="bt"><span>Web apps</span><i>✦</i><span>Chrome extensions</span><i>✦</i><span>Python tools</span><i>✦</i><span>Open to entry-level roles</span><i>✦</i><span>Fiverr @pookie_pakoda</span><i>✦</i></div>
+      </div>
+
+      <!-- work -->
+      <section id="work" aria-labelledby="wh">
+        <div class="sh rv"><span class="lab">I</span>
+          <h2 class="serif" id="wh">Selected work</h2>
+        </div>
+        <article class="row rv"><span class="no mono">01</span>
+          <div>
+            <h3 class="serif"><a class="pl" href="https://chromewebstore.google.com/detail/keepit-%E2%80%93-tab-workspaces-s/mhldbdlepccoejdjnhogckbgijohddlg?hl=en-US" target="_blank" rel="noopener" aria-label="KeepIt (opens in a new tab)">KeepIt<span class="ar" aria-hidden="true">↗</span></a></h3>
+            <p>Chrome tab and workspace manager. Group open tabs into workspaces and switch between them. Live on the Chrome Web Store with free and Pro plans.</p>
+          </div>
+
+          <div>
+            <div class="tg">JavaScript / Manifest V3 / Supabase</div>
+          </div>
+        </article>
+        <article class="row rv"><span class="no mono">02</span>
+          <div>
+            <h3 class="serif"><a class="pl" href="https://github.com/official-naveen/youtube-rag" target="_blank" rel="noopener" aria-label="YouTube RAG (opens in a new tab)">YouTube RAG<span class="ar" aria-hidden="true">↗</span></a></h3>
+            <p>Chat with any video. Answers only from the transcript, with timestamped chunks, direct timestamp lookup and follow-up memory.</p>
+          </div>
+
+          <div>
+            <div class="tg">Python / LangChain / Groq / Gradio</div>
+          </div>
+        </article>
+        <article class="row rv"><span class="no mono">03</span>
+          <div>
+            <h3 class="serif"><a class="pl" href="https://echomemories-three.vercel.app" target="_blank" rel="noopener" aria-label="EchoMemories (opens in a new tab)">EchoMemories<span class="ar" aria-hidden="true">↗</span></a></h3>
+            <p>Anonymous social app. Anonymity enforced server-side, Prisma schema, JWT auth.</p>
+          </div>
+
+          <div>
+            <div class="tg">Next.js / PostgreSQL / Prisma / JWT</div>
+          </div>
+        </article>
+        <article class="row rv"><span class="no mono">04</span>
+          <div>
+            <h3 class="serif"><a class="pl" href="https://fox-blogs.vercel.app" target="_blank" rel="noopener" aria-label="Fox Blogs (opens in a new tab)">Fox Blogs<span class="ar" aria-hidden="true">↗</span></a></h3>
+            <p>Blogging platform. Write, publish and read posts, with admin and ownership rules enforced on the backend.</p>
+          </div>
+
+          <div>
+            <div class="tg">React / Vite / Firebase / Cloudinary</div>
+            <div class="sl"><a href="https://github.com/official-naveen/fox_blogs" target="_blank" rel="noopener" aria-label="Fox Blogs code">code ↗</a></div>
+          </div>
+        </article>
+        <article class="row rv"><span class="no mono">05</span>
+          <div>
+            <h3 class="serif">Hindi Sentiment Analysis</h3>
+            <p>BiLSTM with Word2Vec on ~9,000 Hindi tweets, ~76% accuracy.</p>
+          </div>
+
+          <div>
+            <div class="tg">Python / TensorFlow</div>
+            <div class="sl"><a href="https://github.com/official-naveen/hindi-sentiment-analysis" target="_blank" rel="noopener" aria-label="Hindi Sentiment Analysis code">code ↗</a><a href="https://www.kaggle.com/code/naveen966/hindi-sentiment-analysis" target="_blank" rel="noopener" aria-label="Hindi Sentiment Analysis kaggle">kaggle ↗</a></div>
+          </div>
+        </article>
+        <article class="row rv"><span class="no mono">06</span>
+          <div>
+            <h3 class="serif"><a class="pl" href="https://github.com/official-naveen/Image-Captioning" target="_blank" rel="noopener" aria-label="LookTalk (opens in a new tab)">LookTalk<span class="ar" aria-hidden="true">↗</span></a></h3>
+            <p>Image captioning with ResNet50 features and an LSTM decoder trained on Flickr30k.</p>
+          </div>
+
+          <div>
+            <div class="tg">Python / TensorFlow</div>
+          </div>
+        </article>
+        <article class="row rv"><span class="no mono">07</span>
+          <div>
+            <h3 class="serif"><a class="pl" href="https://github.com/official-naveen/Astro-Info-Chrome-Extension" target="_blank" rel="noopener" aria-label="AstroInfo (opens in a new tab)">AstroInfo<span class="ar" aria-hidden="true">↗</span></a></h3>
+            <p>NASA Picture of the Day new tab. Date browsing, favorites, local history.</p>
+          </div>
+
+          <div>
+            <div class="tg">React / Manifest V3 / NASA APOD API</div>
+          </div>
+        </article>
+      </section>
+
+      <!-- about -->
+      <section id="about" aria-labelledby="ah">
+        <div class="sh rv"><span class="lab">II</span>
+          <h2 class="serif" id="ah">About</h2>
+        </div>
+
+        <div class="about">
+          <div class="rv">
+            <p class="lead serif">I'm a BA (Hons) Hindi student at the University of Delhi (2024–2028) and have taught myself programming for about four years. I build web apps, Chrome extensions and small AI projects, and I ship them: most are live or public on GitHub.</p>
+            <p class="s">I'm comfortable with databases, basic networking and Excel, and I pick up new tools quickly. I'm looking for an entry-level role where I can use these skills and keep learning.</p>
+
+            <div class="facts">
+              <div><span class="mono">Education</span>SGTB Khalsa College, University of Delhi · BA (Hons) Hindi · 2024–2028 (expected)</div>
+              <div><span class="mono">Languages</span>Hindi (native), English (working proficiency)</div>
+            </div>
+          </div>
+
+          <dl class="tb rv">
+            <div>
+              <dt class="mono">Languages</dt>
+              <dd>JavaScript, Python, PHP, SQL</dd>
+            </div>
+            <div>
+              <dt class="mono">Frontend</dt>
+              <dd>React, Next.js, Vite, HTML, CSS</dd>
+            </div>
+            <div>
+              <dt class="mono">Backend</dt>
+              <dd>Node.js, Express, REST APIs, JWT authentication</dd>
+            </div>
+            <div>
+              <dt class="mono">Databases</dt>
+              <dd>PostgreSQL, MySQL, MongoDB, Prisma, Firebase, Supabase, DBMS concepts</dd>
+            </div>
+            <div>
+              <dt class="mono">AI/ML</dt>
+              <dd>TensorFlow, NLP, Computer Vision, RAG, LangChain, Agentic AI</dd>
+            </div>
+            <div>
+              <dt class="mono">Tools</dt>
+              <dd>Git and GitHub, Chrome extensions (Manifest V3), Vercel, Cloudinary, Gradio, Jupyter, Google Colab, web scraping (Scrapy, BeautifulSoup)</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <!-- contact -->
+      <section id="contact" aria-labelledby="ch">
+        <div class="cta">
+          <div class="sh rv"><span class="lab">III</span>
+            <h2 class="serif" id="ch">Contact</h2>
+          </div>
+
+          <div class="rv"><a class="cm serif" href="mailto:contact.naveen.work@gmail.com">contact.naveen.work<wbr>@gmail.com</a>
+
+            <p class="ph2">Phone: <a class="lk" href="tel:+919667110081">+91 9667110081</a></p>
+
+            <div class="cl"><button class="cp" id="copy-email" type="button" data-email="contact.naveen.work@gmail.com" aria-live="polite">Copy email</button><a class="lk" href="https://github.com/official-naveen" target="_blank" rel="noopener">GitHub ↗</a><a class="lk" href="https://www.linkedin.com/in/naveen-kumar-854737446/" target="_blank" rel="noopener">LinkedIn ↗</a><a class="lk" href="https://www.fiverr.com/pookie_pakoda" target="_blank" rel="noopener">Fiverr ↗</a><a class="lk" href="assets/docs/Naveen_Kumar_Resume.pdf" download>Résumé ↓</a></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap mono">
+        <span>© <span id="year">2026</span> Naveen Kumar · Built with plain HTML</span>
+        <a href="#hero">Back to top ↑</a>
+      </div>
+    </footer>
+
+    <script src="js/main.js" defer></script>
+  </body>
+</html>
